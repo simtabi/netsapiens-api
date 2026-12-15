@@ -35,3 +35,6 @@ yarn.lock
 /log
 # Libraries do not track a lock file
 composer.lock
+
+# PHPUnit/Pest result cache (the default `cacheDirectory`)
+/.phpunit.cache/
