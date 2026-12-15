@@ -18,7 +18,7 @@ Semantic versioning. Changes are collected under `[Unreleased]` in [CHANGELOG.md
 
    ```bash
    git fetch origin
-   git tag -a vX.Y.Z -m vX.Y.Z origin/master
+   git tag -a vX.Y.Z -m vX.Y.Z origin/main
    git push origin vX.Y.Z
    ```
 
