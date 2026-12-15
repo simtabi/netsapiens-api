@@ -4,6 +4,12 @@ All notable changes to `simtabi/netsapiens-api` are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- The default branch is `main`, renamed from `master`. GitHub redirects the old name, and the
+  branch ruleset targets the default branch rather than a name, so it followed the rename.
+  `docs/release.md` told you to tag `origin/master`, which no longer exists.
+
 ### Added
 
 - `composer test-live` runs a read-only sweep of 89 GET operations against a real server named in
